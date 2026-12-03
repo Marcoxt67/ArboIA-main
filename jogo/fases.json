@@ -1,0 +1,106 @@
+{
+  "titulo": "Trilha ARboIA",
+  "descricao": "Nove desafios, um para cada limite planetário. Em cada fase, monte fichas e conecte problemáticas e intervenções para desenvolver propostas sustentáveis.",
+  "nota": "A pontuação recompensa completude, conexão entre limites, sinergias e identificação de efeitos colaterais — não 'respostas certas'.",
+  "fases": [
+    {
+      "numero": 1,
+      "nome": "Mudanças Climáticas",
+      "explicacao": "Alterações no clima da Terra, causadas principalmente pelo excesso de gases de efeito estufa liberados pelas atividades humanas.",
+      "meta": 60,
+      "icone": "🌡️",
+      "cor": "#198754",
+      "limite_foco": "clima",
+      "desafio": "Monte uma proposta para reduzir as mudanças climáticas, conectando a problemática das emissões de CO₂, eventos extremos ou derretimento das calotas polares a uma intervenção sustentável.",
+      "dica": "Considere redução de emissões, eficiência energética, energia renovável e adaptação climática."
+    },
+    {
+      "numero": 2,
+      "nome": "Integridade da Biosfera",
+      "explicacao": "Representa a diversidade de seres vivos e o equilíbrio dos ecossistemas, ameaçados pelo desmatamento, pela perda de espécies e pela degradação ambiental.",
+      "meta": 60,
+      "icone": "🦋",
+      "cor": "#2e7d4f",
+      "limite_foco": "biodiversidade",
+      "desafio": "Investigue uma problemática que afete a integridade da biosfera, como perda de habitats, polinizadores ou espécies invasoras, e conecte-a a uma intervenção que proteja a vida.",
+      "dica": "Considere restauração de habitats, corredores ecológicos, proteção de espécies e controle de invasoras."
+    },
+    {
+      "numero": 3,
+      "nome": "Mudanças no Uso da Terra",
+      "explicacao": "Acontece quando áreas naturais são transformadas em cidades, plantações e pastagens, reduzindo e fragmentando os habitats naturais.",
+      "meta": 60,
+      "icone": "🌳",
+      "cor": "#6f42c1",
+      "limite_foco": "uso_solo",
+      "desafio": "Analise como a expansão urbana ou agropecuária e a conversão de florestas alteram o uso da terra. Proponha uma intervenção que reduza esses impactos.",
+      "dica": "Considere planejamento urbano, manejo sustentável do solo, restauração e agricultura regenerativa."
+    },
+    {
+      "numero": 4,
+      "nome": "Ciclo do Nitrogênio e do Fósforo",
+      "explicacao": "Envolvem a circulação de elementos como nitrogênio e fósforo na natureza, que pode ser desequilibrada pelo excesso desses nutrientes, prejudicando os solos e os ambientes aquáticos.",
+      "meta": 70,
+      "icone": "🌾",
+      "cor": "#6610f2",
+      "limite_foco": "nitrogenio",
+      "desafio": "Explique como o uso excessivo de fertilizantes e a eutrofização afetam os ciclos do nitrogênio e do fósforo. Escolha intervenções para reduzir o excesso de nutrientes.",
+      "dica": "Considere manejo de nutrientes, fertilizantes orgânicos, controle do escoamento e tratamento de efluentes."
+    },
+    {
+      "numero": 5,
+      "nome": "Uso de Água Doce",
+      "explicacao": "Refere-se à utilização da água de rios, lagos, aquíferos e outros reservatórios, que pode ser comprometida pelo consumo excessivo, desperdício e poluição.",
+      "meta": 70,
+      "icone": "💧",
+      "cor": "#0d6efd",
+      "limite_foco": "agua",
+      "desafio": "Aborde uma crise de água doce, a superexploração de aquíferos ou a redução da disponibilidade de água e proponha formas de conservação e gestão.",
+      "dica": "Considere eficiência hídrica, captação de chuva, proteção de nascentes e recuperação de bacias."
+    },
+    {
+      "numero": 6,
+      "nome": "Acidificação dos Oceanos",
+      "explicacao": "Acontece quando os oceanos absorvem parte do gás carbônico presente na atmosfera, tornando a água mais ácida e prejudicando organismos marinhos.",
+      "meta": 70,
+      "icone": "🪸",
+      "cor": "#0dcaf0",
+      "limite_foco": "oceanos",
+      "desafio": "Analise impactos da acidificação dos oceanos sobre os recifes, o carbonato na água ou as cadeias alimentares, relacionando o problema a uma ação de proteção marinha.",
+      "dica": "Considere redução de CO₂, proteção e recuperação de ecossistemas marinhos e monitoramento."
+    },
+    {
+      "numero": 7,
+      "nome": "Carga de Aerossóis Atmosféricos",
+      "explicacao": "São pequenas partículas presentes no ar, liberadas por fontes naturais e atividades humanas, como queimadas e indústrias, que podem afetar a saúde, o clima e o equilíbrio atmosférico.",
+      "meta": 80,
+      "icone": "🌬️",
+      "cor": "#6c757d",
+      "limite_foco": "aerossois",
+      "desafio": "Investigue a poluição por partículas, fumaça de queimadas ou emissões industriais e proponha medidas de controle e prevenção da carga de aerossóis atmosféricos.",
+      "dica": "Considere controle de emissões atmosféricas, prevenção de queimadas e monitoramento de partículas."
+    },
+    {
+      "numero": 8,
+      "nome": "Novas Entidades Químicas (Poluentes Sintéticos)",
+      "explicacao": "São materiais, substâncias e compostos criados ou introduzidos pelos seres humanos, como plásticos, pesticidas e produtos químicos sintéticos, que podem causar danos ao meio ambiente e aos seres vivos.",
+      "meta": 80,
+      "icone": "🧪",
+      "cor": "#d63384",
+      "limite_foco": "entidades_quimicas",
+      "desafio": "Explore o impacto de poluentes sintéticos, microplásticos ou substâncias persistentes, como PFAS, e proponha ações para prevenir, monitorar ou controlar sua contaminação.",
+      "dica": "Considere substituição de químicos perigosos, gestão de resíduos, monitoramento e prevenção de contaminantes."
+    },
+    {
+      "numero": 9,
+      "nome": "Depleção da Camada de Ozônio",
+      "explicacao": "É causada por substâncias que danificam a camada de ozônio, responsável por proteger a Terra de grande parte da radiação ultravioleta do Sol.",
+      "meta": 90,
+      "icone": "☀️",
+      "cor": "#ffc107",
+      "limite_foco": "ozonio",
+      "desafio": "Analise o uso de substâncias destruidoras da camada de ozônio, os efeitos da radiação UV-B e os impactos sobre ecossistemas ou agricultura. Proponha ações de prevenção e controle.",
+      "dica": "Considere eliminação e controle de substâncias destruidoras do ozônio e proteção contra exposição excessiva à radiação UV-B."
+    }
+  ]
+}

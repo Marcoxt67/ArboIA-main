@@ -1,0 +1,28 @@
+# Segredos e configuração local — nunca entrem na imagem Docker
+.env
+.env.*
+!.env.example
+
+# Ambientes virtuais e cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Dados gerados em tempo de execução
+app/uploads/*
+!app/uploads/.gitkeep
+
+# Ferramentas locais de desenvolvimento
+.ferramentas/
+scripts/
+
+# Sistema operacional / IDE / Git
+.git/
+.gitignore
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

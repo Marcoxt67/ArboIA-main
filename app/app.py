@@ -636,19 +636,20 @@ def analisar_fase():
 
     try:
         relatorio = processar(caminho, request.form.get("texto_manual", ""))
+        meta = int(fase_atual["meta"])
+        pontuacao = calcular_pontuacao(relatorio, meta)
+        registrar_tentativa(
+            numero, pontuacao["pontos"], meta,
+            pontuacao["atingiu"], relatorio["imagem"], relatorio,
+        )
     except Exception as exc:  # noqa: BLE001
-        logging.exception("Falha no pipeline de análise de fase (/analisar_fase)")
+        logging.exception("Falha na análise/pontuação da fase (/analisar_fase)")
         return render_template(
-            "resultado_fase.html", erro=f"Não foi possível analisar. Consulte os logs do servidor. ({type(exc).__name__})",
-            fase=fase_atual, progresso=progresso, pontuacao=None, relatorio=None,
+            "resultado_fase.html",
+            erro=f"Não foi possível concluir a análise desta vez ({type(exc).__name__}). "
+                 "Tente de novo em instantes ou preencha o campo 'Texto das fichas'.",
+            fase=fase_atual, progresso=obter_progresso(), pontuacao=None, relatorio=None,
         ), 500
-
-    meta = int(fase_atual["meta"])
-    pontuacao = calcular_pontuacao(relatorio, meta)
-    registrar_tentativa(
-        numero, pontuacao["pontos"], meta,
-        pontuacao["atingiu"], relatorio["imagem"], relatorio,
-    )
 
     return render_template(
         "resultado_fase.html",
@@ -774,6 +775,27 @@ def uploads(nome):
 @app.errorhandler(413)
 def muito_grande(_exc):
     return jsonify({"erro": "A imagem é muito grande (máximo 16 MB)."}), 413
+
+
+@app.errorhandler(500)
+def erro_interno(exc):
+    """Evita a página genérica 'Internal Server Error'."""
+    logging.exception("Erro interno não tratado: %s", exc)
+    return render_template(
+        "erro.html",
+        mensagem="Ocorreu um erro inesperado. Tente novamente em instantes.",
+    ), 500
+
+
+@app.route("/status")
+def status():
+    """Diagnóstico sem segredos: habilita conferir o deploy no Render."""
+    return jsonify({
+        "status": "ok",
+        "total_fases": TOTAL_FASES,
+        "total_limites": len(base_conhecimento["limites"]),
+        "api": status_api(),
+    })
 
 
 if __name__ == "__main__":

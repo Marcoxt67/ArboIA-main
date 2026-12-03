@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% from "_icones.html" import icone %}
+{% block titulo %}Erro — ARborIA{% endblock %}
+{% block nav_ativo %}jogar{% endblock %}
+{% block topo_titulo %}<span>Ops</span>{% endblock %}
+
+{% block conteudo %}
+<section class="cartao cartao-ouro text-center fade-up">
+  <div style="font-size:2.6rem">🌱</div>
+  <h2 class="h5 fw-bold">Não foi possível concluir</h2>
+  <p>{{ mensagem }}</p>
+  <div class="d-grid gap-2">
+    <a href="/jogo" class="botao-principal">{{ icone('voltar') }} Voltar para a trilha</a>
+    <a href="/configuracoes" class="botao-contorno">{{ icone('config') }} Ver configuração da IA</a>
+  </div>
+</section>
+{% endblock %}

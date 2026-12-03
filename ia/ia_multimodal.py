@@ -183,6 +183,7 @@ def testar_conexao(chave: str | None = None, base: str | None = None,
             model=modelo_cfg,
             messages=[{"role": "user", "content": "Responda apenas: OK"}],
             max_tokens=5,
+            timeout=30,
         )
         return True, f"Conexão OK com {modelo_cfg}."
     except Exception as exc:  # noqa: BLE001
@@ -278,7 +279,8 @@ def analisar_imagem(caminho: str, modelo: str | None = None,
                     },
                 ],
                 temperature=0.2,
-                max_tokens=4000,
+                max_tokens=2500,
+                timeout=90,
             )
             conteudo = resposta.choices[0].message.content or ""
             dados = _extrair_json(conteudo)
